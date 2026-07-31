@@ -1,2 +1,24 @@
 # web-counter
-A simple web counter created with React and Vite
+
+Простой счётчик, созданный с использованием React и Vite.
+
+## Используемые технологии
+
+- React
+- Vite
+- JavaScript
+- CSS
+
+## Возможности
+
+- Быстрый запуск через Vite
+- Интерактивный интерфейс
+- Работа с React-компонентами
+- Адаптивный дизайн
+
+## Запуск проекта
+
+Установить зависимости:
+
+```bash
+npm install
