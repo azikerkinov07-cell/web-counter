@@ -1,0 +1,12 @@
+{
+    "editor.fontFamily": "JetBrains Mono, monospace",
+    "editor.fontSize": 14,
+    "editor.fontLigatures": true,
+    "editor.tabSize": 2,
+    "editor.formatOnSave": true,
+    "files.autoSave": "afterDelay",
+    "files.exclude": {
+        "node_modules": true,
+        "dist": true
+    }
+}
